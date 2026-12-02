@@ -86,7 +86,9 @@
   <ItemGroup>
     <ClCompile Include="src\glad.c" />
     <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\Mesh.cpp" />
     <ClCompile Include="src\Shader.cpp" />
+    <ClCompile Include="src\Texture.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="inc\fast_obj.h" />
@@ -94,7 +96,9 @@
     <ClInclude Include="inc\raymath.h" />
     <ClInclude Include="inc\stb_image.h" />
     <ClInclude Include="inc\stb_image_write.h" />
+    <ClInclude Include="src\Mesh.h" />
     <ClInclude Include="src\Shader.h" />
+    <ClInclude Include="src\Texture.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="assets\shaders\a1_triangle.frag" />
@@ -103,8 +107,15 @@
     <None Include="assets\shaders\a2_lines.vert" />
     <None Include="assets\shaders\a3_mesh.frag" />
     <None Include="assets\shaders\a3_mesh.vert" />
+    <None Include="assets\shaders\a4_textures.frag" />
   </ItemGroup>
   <ItemGroup>
+    <Image Include="assets\textures\ct4_black.png" />
+    <Image Include="assets\textures\ct4_blue.png" />
+    <Image Include="assets\textures\ct4_grey.png" />
+    <Image Include="assets\textures\ct4_orange.png" />
+    <Image Include="assets\textures\ct4_red.png" />
+    <Image Include="assets\textures\ct4_specular.png" />
     <Image Include="assets\textures\head.png" />
     <Image Include="assets\textures\test.png" />
     <Image Include="assets\textures\trees.png" />
@@ -120,6 +131,11 @@
       <FileType>Document</FileType>
     </None>
     <None Include="assets\meshes\trees.obj">
+      <FileType>Document</FileType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="assets\meshes\ct4.obj">
       <FileType>Document</FileType>
     </None>
   </ItemGroup>

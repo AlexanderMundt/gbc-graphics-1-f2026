@@ -27,6 +27,12 @@
     <ClCompile Include="src\Shader.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="src\Mesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Texture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Shader.h">
@@ -45,6 +51,12 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="inc\stb_image_write.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Mesh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Texture.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -79,6 +91,12 @@
     <None Include="assets\meshes\trees.obj">
       <Filter>Resource Files</Filter>
     </None>
+    <None Include="assets\shaders\a4_textures.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="assets\meshes\ct4.obj">
+      <Filter>Resource Files</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <Image Include="assets\textures\head.png">
@@ -88,6 +106,24 @@
       <Filter>Resource Files</Filter>
     </Image>
     <Image Include="assets\textures\trees.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="assets\textures\ct4_black.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="assets\textures\ct4_blue.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="assets\textures\ct4_grey.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="assets\textures\ct4_orange.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="assets\textures\ct4_red.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="assets\textures\ct4_specular.png">
       <Filter>Resource Files</Filter>
     </Image>
   </ItemGroup>
