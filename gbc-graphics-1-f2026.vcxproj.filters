@@ -97,6 +97,7 @@
     <None Include="assets\meshes\ct4.obj">
       <Filter>Resource Files</Filter>
     </None>
+    <None Include="assets\shaders\a5_lighting.frag" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="assets\textures\head.png">
